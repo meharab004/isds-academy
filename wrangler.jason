@@ -1,0 +1,23 @@
+{
+
+  "name": "isds-academy",
+
+  "compatibility_date": "2026-01-01",
+
+  "pages_build_output_dir": ".",
+
+  "d1_databases": [
+
+    {
+
+      "binding": "DB",
+
+      "database_name": "isds_db",
+
+      "database_id": "bdfb44ed-3039-4425-80fd-7d10f7bdaa4d"
+
+    }
+
+  ]
+
+}
